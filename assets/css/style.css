@@ -333,7 +333,7 @@ body{
     font-size: 20px;
     color: #68686889;
 }
-@media (max-width:800px){
+@media (max-width:600px){
     .Section-Home{
         width: 97vw;
         background-size: 97vw 100vh;
