@@ -422,7 +422,8 @@ html, body{
         height: auto;
     }
     .img-Build img{
-        width: 250px;
+        width: 90%;
+        
     }
     .img-Facility img {
         width: 100%;
