@@ -424,8 +424,11 @@ html, body{
     .img-Build img{
         width: 100%;
     }
+    .img-Build label {
+        width: 90%;
+    }
     .img-Facility img {
-        width: 100%;
+        width: 90%;
         height: 250px;
         object-fit: cover;
     }
