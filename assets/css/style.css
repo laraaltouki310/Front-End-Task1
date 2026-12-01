@@ -116,7 +116,7 @@ html, body{
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    width: 250px;
+    width: 300px;
     height: 210px;
     text-align: center;
     background: #fff3f3;
@@ -407,8 +407,8 @@ html, body{
         padding: 0 15px;
     }
     .card {
-        width: 100%;
-        max-width: 340px;
+        width: 250px;
+        max-width: 300px;
         height: auto;
     }
     .Container-img, .Container-Image, .Container-say {
