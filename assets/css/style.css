@@ -422,34 +422,10 @@ html, body{
         margin-left: 20px;
         height: auto;
     }
-    .img-Build {
+    .img-Build{
         width: 100%;
-        max-width: 320px;
-        height: 420px;
-        margin: 0 auto 20px auto;
-        border-radius: 10px;
-        overflow: hidden;
-        position: relative;
-    }
-    .img-Build img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-    }
-    .img-Build label {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background-color: rgba(235, 77, 75, 0.75);
-        color: white;
-        font-size: 24px;
-        font-weight: bold;
+        max-width: 340px;
+        height: auto;
     }
     .img-Facility img {
         width: 90%;
