@@ -417,8 +417,8 @@ html, body{
         padding: 0 15px;
     }
     .img-Build, .img-Facility {
-        width: 100%;
-        max-width: 100%;
+        width: 90%;
+        max-width: 90%;
         height: auto;
     }
     .img-Build img{
