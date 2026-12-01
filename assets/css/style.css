@@ -350,7 +350,7 @@ html, body {
     .bar-h {
         width: 100%;
         justify-content: space-between;
-        padding: 0 15px;
+        padding: 0 5px;
         gap: 0px;
     }
     .logo img {
@@ -358,7 +358,7 @@ html, body {
         height: 50px;
     }
     .list a {
-        font-size: 10px;
+        font-size: 8px;
         margin-right: 1px;
     }
     .header-Title h1 {
