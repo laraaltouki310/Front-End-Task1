@@ -38,9 +38,6 @@ html, body {
 .logo img{
     cursor: pointer;
 }
-.list{
-    display:none;
-}
 .list a{
     color: white;
     font-weight: bold;
