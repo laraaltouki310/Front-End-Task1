@@ -424,12 +424,11 @@ html, body{
     }
     .img-Build{
         width: 90%;
-        max-width: 90%;
-        margin-left: 20px;
+        max-width: 80%;
         height: auto;
     }
     .img-Build img{
-        width: 90%;
+        width: 100%;
     }
     .img-Build label {
         width: 90%;
