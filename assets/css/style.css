@@ -405,6 +405,7 @@ html, body {
     }
     .C-title p{
         font-size: 10px;
+        text-align: center;
     }
     .Section-Contact {
         width: 90%;
