@@ -418,7 +418,7 @@ html, body{
     }
     .img-Build, .img-Facility {
         width: 90%;
-        max-width: 90%;
+        max-width: 100%;
         height: auto;
     }
     .img-Build img{
