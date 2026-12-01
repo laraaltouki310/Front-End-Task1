@@ -428,6 +428,9 @@ html, body{
         width: 100%;
         border-radius: 10px;
     }
+    .img-Build:hover img {
+        transform: none;
+    }
     .img-Facility img {
         width: 100%;
         height: 250px;
