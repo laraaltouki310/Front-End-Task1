@@ -423,7 +423,7 @@ html, body{
     }
     .img-Build img{
         width: 90%;
-        
+        border-radius: 15px;
     }
     .img-Facility img {
         width: 100%;
