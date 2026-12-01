@@ -30,6 +30,7 @@ html, body{
     color: white;
     font-size: 24px;
     cursor: pointer;
+    margin-right: 5px;
 }
 .logo img{
     width: 150px;
