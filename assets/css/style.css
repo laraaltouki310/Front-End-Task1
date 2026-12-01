@@ -403,6 +403,9 @@ html, body {
     .img-Say img {
         margin: 0 0 10px 0;
     }
+    .C-title{
+        width: 80%;
+    }
     .C-title p{
         font-size: 10px;
         text-align: center;
