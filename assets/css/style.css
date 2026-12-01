@@ -30,7 +30,6 @@ html, body{
     color: white;
     font-size: 24px;
     cursor: pointer;
-    margin-right: 5px;
 }
 .logo img{
     width: 150px;
@@ -390,6 +389,7 @@ html, body{
     }
     .menu-btn {
         display: block;
+        margin-right: 10px;
     }
     .logo img {
         width: 75px;
