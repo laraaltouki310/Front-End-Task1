@@ -421,6 +421,9 @@ html, body{
         max-width: 300px;
         height: auto;
     }
+    .img-Build img{
+        width: 250px;
+    }
     .img-Facility img {
         width: 100%;
         height: 250px;
