@@ -429,7 +429,7 @@ html, body{
         border-radius: 10px;
     }
     .img-Build:hover img {
-        transform: none;
+        transform: scale(1);
     }
     .img-Facility img {
         width: 100%;
