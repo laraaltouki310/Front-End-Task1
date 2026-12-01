@@ -429,10 +429,9 @@ html, body{
     }
     .img-Build img{
         width: 90%;
-        margin-right: 10px;
     }
     .img-Build label {
-        width: 10%;
+        width: 90%;
     }
     .img-Facility img {
         width: 90%;
