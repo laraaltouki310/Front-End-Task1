@@ -14,7 +14,7 @@ html, body {
     width: 99vw;
     height: 100vh;
     gap: 10px;
-    background:  linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url('./assets/midia/background.png') no-repeat;
+    background:  linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url('../midia/background.png') no-repeat;
     background-size: 100vw 100vh;
 }
 .bar-h{
@@ -281,7 +281,7 @@ html, body {
     height: 55vh;
     margin-left: 10%;
     margin-bottom: 90px;
-    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('./assets/midia/team.jpg') ;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('../midia/team.jpg') ;
 }
 .Container-Contact{
     display: flex;
