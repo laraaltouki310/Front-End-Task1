@@ -403,6 +403,8 @@ html, body {
     .img-Say img {
         margin: 0 0 10px 0;
     }
+    .C-title p{
+        font-size: 12px;
     .Section-Contact {
         width: 90%;
         margin-left: auto;
