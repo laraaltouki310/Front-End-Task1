@@ -424,6 +424,10 @@ html, body{
     .img-Build img{
         width: 100%;
     }
+    .img-Build label {
+        width: 90%;
+        border-radius: 10px;
+    }
     .img-Facility img {
         width: 100%;
         height: 250px;
