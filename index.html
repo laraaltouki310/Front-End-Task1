@@ -169,6 +169,19 @@
             </p>
         </div>
     </section>
-    <script src="assets/js/script.js"></script>
+    <script>
+        const navLinks = document.getElementById("navLinks");
+        const menuBtn = document.querySelector(".menu-btn");
+
+        function toggleMenu() {
+            navLinks.classList.toggle("active");
+        }
+
+        document.addEventListener("click", function(event) {
+            if (!navLinks.contains(event.target) && !menuBtn.contains(event.target)) {
+            navLinks.classList.remove("active");
+            }
+    });
+    </script>
 </body>
 </html>
