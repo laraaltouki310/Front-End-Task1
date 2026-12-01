@@ -1,5 +1,5 @@
 html, body {
-     margin: 0;
+    margin: 0;
     padding: 0;
     width: 100%;
     max-width: 100%;
@@ -14,7 +14,7 @@ html, body {
     width: 99vw;
     height: 100vh;
     gap: 10px;
-    background:  linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url('../midia/background.png') no-repeat;
+    background:  linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url('./assets/midia/background.png') no-repeat;
     background-size: 100vw 100vh;
 }
 .bar-h{
@@ -25,12 +25,21 @@ html, body {
     gap: 800px;
     margin-top: 5px;
 }
+.menu-btn {
+    display: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
 .logo img{
     width: 150px;
     height: 110px;
 }
 .logo img{
     cursor: pointer;
+}
+.list{
+    display:none;
 }
 .list a{
     color: white;
@@ -275,7 +284,7 @@ html, body {
     height: 55vh;
     margin-left: 10%;
     margin-bottom: 90px;
-    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('../midia/team.jpg') ;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('./assets/midia/team.jpg') ;
 }
 .Container-Contact{
     display: flex;
@@ -347,16 +356,46 @@ html, body {
     .bar-h {
         width: 100%;
         justify-content: space-between;
-        padding: 0 10px;
-        gap: 0px;
+        padding: 0 5px;
+        gap: 0;
+    }
+    .list {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 45px;
+        right: -150px;
+        width: 100px;
+        height: 45vh;
+        padding-top: 25px;
+        background: linear-gradient(#04091e , #2f418b);
+        border-radius: 10px 0px 0px 10px;
+        transition: right 0.3s ease;
+        z-index: 1000;
+    }
+    .list.active {
+        right: 0; 
+    }
+    .list a {
+        font-size: 14px;
+        margin-bottom: 10px;
+        color: white;
+        margin-left: 20px;
+    }
+    .list a:hover{
+        border-bottom: none;
+        background-color: #f44336;
+        padding: 5px 5px 5px 5px;
+        border-radius: 10px;
+    }
+    .menu-btn {
+        display: block;
     }
     .logo img {
         width: 75px;
         height: 50px;
-    }
-    .list a {
-        font-size: 8px;
-        margin-right: 5px;
     }
     .header-Title h1 {
         font-size: 36px;
@@ -390,7 +429,7 @@ html, body {
         object-fit: cover;
     }
     .img-Say {
-        width: 90%;
+        width: 100%;
         max-width: 340px;
         height: auto;
         padding: 15px;
@@ -399,9 +438,6 @@ html, body {
     }
     .img-Say img {
         margin: 0 0 10px 0;
-    }
-    .C-title p{
-        font-size: 10px;
     }
     .Section-Contact {
         width: 90%;
@@ -412,9 +448,5 @@ html, body {
     }
     .Section-Contact label {
         font-size: 22px;
-    }
-}
-    .img-Say{
-        width: 400px;
     }
 }
