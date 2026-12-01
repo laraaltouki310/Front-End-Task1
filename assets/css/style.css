@@ -422,10 +422,10 @@ html, body{
         height: auto;
     }
     .img-Build img{
-        width: 100%;
+        width: 90%;
     }
     .img-Build label {
-        width: 90%;
+        width: 100%;
         border-radius: 10px;
     }
     .img-Facility img {
