@@ -422,14 +422,7 @@ html, body{
         height: auto;
     }
     .img-Build img{
-        width: 80%;
-    }
-    .img-Build label {
         width: 100%;
-        border-radius: 10px;
-    }
-    .img-Build:hover img {
-        transform: scale(1);
     }
     .img-Facility img {
         width: 100%;
