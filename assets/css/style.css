@@ -445,11 +445,14 @@ html, body{
         margin: 0 0 10px 0;
     }
     .Section-Contact {
-        width: 70%;
+        width: 90%;
         margin-left: auto;
         margin-right: auto;
         padding: 20px;
         background-size: cover;
+    }
+    .Container-Contact{
+        width: 70%;
     }
     .Section-Contact label {
         font-size: 22px;
