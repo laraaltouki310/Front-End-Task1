@@ -20,6 +20,9 @@
                 <i class="fa-solid fa-bars" id="menuIcon"></i>
             </div>
             <div class="list" id="navLinks">
+                <div class="menu-Btn" onclick="toggleMenu()">
+                    <i class="fa-solid fa-xmark" id="menuIcon"></i>
+                </div>
                 <a href="#">HOME</a>
                 <a href="#">ABOUT</a>
                 <a href="#">COURSE</a>
@@ -172,27 +175,16 @@
     <script>
         const navLinks = document.getElementById("navLinks");
         const menuBtn = document.querySelector(".menu-btn");
-        const menuIcon = document.getElementById("menuIcon");
 
         function toggleMenu() {
             navLinks.classList.toggle("active");
-    
-            if (navLinks.classList.contains("active")) {
-                menuIcon.classList.remove("fa-bars");
-                menuIcon.classList.add("fa-xmark");
-            } else {
-                menuIcon.classList.remove("fa-xmark");
-                menuIcon.classList.add("fa-bars");
-            }
         }
 
         document.addEventListener("click", function(event) {
-        if (!navLinks.contains(event.target) && !menuBtn.contains(event.target)) {
-            navLinks.classList.remove("active");
-            menuIcon.classList.remove("fa-xmark");
-            menuIcon.classList.add("fa-bars");
-        }
-    });
+            if (!navLinks.contains(event.target) && !menuBtn.contains(event.target)) {
+                navLinks.classList.remove("active");
+            }
+        });
     </script>
 </body>
 </html>
