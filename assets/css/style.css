@@ -387,9 +387,17 @@ html, body{
         padding: 5px 5px 5px 5px;
         border-radius: 10px;
     }
-    .menu-btn {
+    .menu-btn{
         display: block;
-        margin-right: 10px;
+        cursor: pointer;
+    }
+    .menu-Btn {
+        display: block;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+        margin-left: 60px;
+        margin-bottom: 15px;
     }
     .logo img {
         width: 75px;
